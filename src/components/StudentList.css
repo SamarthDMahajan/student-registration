@@ -1,0 +1,140 @@
+.list-card {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-left: 2.5px solid var(--color-primary);
+  padding: 24px 28px;
+}
+
+.list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.list-heading {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin: 0;
+}
+
+.search-input {
+  width: 280px;
+  max-width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background-color: var(--color-card);
+  color: var(--color-ink);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 2px rgba(201, 110, 59, 0.22);
+}
+
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 640px;
+  text-align: left;
+}
+
+.student-table thead tr {
+  background-color: var(--color-primary);
+  color: var(--color-bg);
+}
+
+.student-table th {
+  padding: 11px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.student-table tbody tr {
+  background-color: var(--color-card);
+  border-bottom: 1px solid var(--color-border);
+  transition: background-color 0.12s ease;
+}
+
+.student-table tbody tr:not(.empty-row):hover {
+  background-color: #FAF7F2;
+}
+
+.student-table td {
+  padding: 12px 14px;
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+.empty-row td {
+  text-align: center;
+  padding: 32px 16px;
+  color: #5A645E;
+}
+
+.action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.btn-edit {
+  background-color: transparent;
+  color: var(--color-accent);
+  border: 1px solid var(--color-accent);
+  border-radius: 4px;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.btn-edit:hover {
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+}
+
+.btn-delete {
+  background-color: var(--color-danger);
+  color: var(--color-bg);
+  border: 1px solid var(--color-danger);
+  border-radius: 4px;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.btn-delete:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 640px) {
+  .list-card {
+    padding: 20px 18px;
+  }
+
+  .list-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+}

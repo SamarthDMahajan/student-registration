@@ -1,0 +1,60 @@
+.confirm-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(31, 42, 36, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 100;
+}
+
+.confirm-dialog {
+  width: 100%;
+  max-width: 400px;
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-left: 2.5px solid var(--color-danger);
+  padding: 24px;
+}
+
+.confirm-message {
+  margin: 0 0 22px 0;
+  color: var(--color-ink);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.confirm-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.btn-dialog-cancel {
+  background-color: transparent;
+  color: var(--color-ink);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn-dialog-cancel:hover {
+  background-color: var(--color-bg);
+}
+
+.btn-dialog-delete {
+  background-color: var(--color-danger);
+  color: var(--color-bg);
+  border: 1px solid var(--color-danger);
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn-dialog-delete:hover {
+  opacity: 0.92;
+}
